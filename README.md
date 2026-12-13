@@ -1,0 +1,21 @@
+# Your Wallet's One-Line Yelp Review of Your Spending
+
+[![GitHub stars](https://img.shields.io/github/stars/135479sun-glitch/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)](https://github.com/135479sun-glitch/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/135479sun-glitch/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)](https://github.com/135479sun-glitch/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/network/members)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/135479sun-glitch/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/blob/main/LICENSE)
+
+An entry for the make.fun competition "Your Wallet's One-Line Yelp Review of Your Spending": a single line, at most 199 characters, in which a tired wallet rates its owner. The angle here is demotion — the owner taps a phone to pay, so the wallet no longer handles money at all; it just carries home the receipts, expired coupons and coffee stamps, and signs off fondly as the evidence locker.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+This writes the entry line to `/output/entry.txt` (UTF-8, single line, no trailing newline, mode 0644). To write somewhere else, set `MAKEFUN_OUTPUT_DIR`:
+
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+```
+
+The program validates the line (1–199 characters, single line, no padding) before writing and verifies the written bytes and file mode afterwards. It uses only the Python standard library.
