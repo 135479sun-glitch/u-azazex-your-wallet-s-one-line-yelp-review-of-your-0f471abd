@@ -6,6 +6,8 @@
 
 An entry for the make.fun competition "Your Wallet's One-Line Yelp Review of Your Spending": a single line, at most 199 characters, in which a tired wallet rates its owner. The angle here is demotion — the owner taps a phone to pay, so the wallet no longer handles money at all; it just carries home the receipts, expired coupons and coffee stamps, and signs off fondly as the evidence locker.
 
+The review mechanism is a strict two-star rating, not a rant: the wallet keeps one star for loyalty and a second for sheer survival, then files its evidence — the receipts, expired coupons and coffee stamps it is made to carry — before signing off as the evidence locker. That structure lets the line land as a Yelp review (rating first, complaint second, fond sign-off last) while making the demotion, not the spending itself, the joke.
+
 ## Run
 
 ```sh
